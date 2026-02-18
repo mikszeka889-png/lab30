@@ -1,0 +1,21 @@
+{
+  "name": "Прогноз погоды - Лаба 31",
+  "short_name": "Погода",
+  "description": "Приложение для прогноза погоды с Firebase",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#667eea",
+  "theme_color": "#667eea",
+  "orientation": "portrait",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["weather", "utilities"],
+  "lang": "ru"
+}
